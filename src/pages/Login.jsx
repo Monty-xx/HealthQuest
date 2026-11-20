@@ -60,13 +60,6 @@ export default function Login({ onLogin, onSignup }) {
             </p>
           </div>
 
-          {/* Demo credentials hint */}
-          <div className="bg-blue-50 border border-blue-200 rounded-xl p-3 mb-4 text-xs text-blue-800">
-            <p className="font-semibold mb-1">Demo credentials</p>
-            <p>Patient: <code className="bg-white px-1 rounded">DEMO-PATIENT</code></p>
-            <p>Staff (doctor/admin): <code className="bg-white px-1 rounded">DEMO-STAFF</code></p>
-          </div>
-
           <form onSubmit={handleSubmit} className="space-y-4">
             {error && (
               <div className="bg-red-50 text-red-600 text-sm p-3 rounded-xl border border-red-200">{error}</div>
