@@ -1,6 +1,6 @@
 # HealthQuest
 
-A centralized, multi-clinic healthcare platform for Grenada — built to modernize appointment scheduling, secure patient-doctor communication, and clinical record management while preserving strict data isolation between clinics.
+A centralized, multi-clinic healthcare platform for Grenada - built to modernize appointment scheduling, secure patient-doctor communication, and clinical record management while preserving strict data isolation between clinics.
 
 **Final Year Project** · B.Sc. Information Technology · St. George's University, Grenada
 
