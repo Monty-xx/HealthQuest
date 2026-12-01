@@ -1,4 +1,4 @@
-# 🏥 HealthQuest
+# HealthQuest
 
 A centralized, multi-clinic healthcare platform for Grenada — built to modernize appointment scheduling, secure patient-doctor communication, and clinical record management while preserving strict data isolation between clinics.
 
@@ -12,7 +12,7 @@ A centralized, multi-clinic healthcare platform for Grenada — built to moderni
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Features by Role](#-features-by-role)
@@ -30,7 +30,7 @@ A centralized, multi-clinic healthcare platform for Grenada — built to moderni
 
 ---
 
-## 🌟 Overview
+## Overview
 
 Grenada's healthcare system currently relies on manual coordination — patients call clinics during business hours, wait on hold, and hope a slot is available. Medical records are siloed per facility, and there is no structured channel for follow-up communication after a visit. When a patient moves between providers, their history does not follow them.
 
@@ -47,7 +47,7 @@ The platform is designed to serve multiple clinics on a single deployment while 
 
 ---
 
-## ✨ Features by Role
+## Features by Role
 
 ### Patient Dashboard
 - Book, reschedule, and cancel appointments across multiple clinics
@@ -113,7 +113,7 @@ HealthQuest follows a three-tier cloud-native architecture:
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -130,7 +130,7 @@ HealthQuest follows a three-tier cloud-native architecture:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
