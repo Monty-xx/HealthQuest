@@ -36,7 +36,7 @@ export default function AdminCodes({ profile, onRefresh }) {
     if (error) { alert('Regenerate failed: ' + error.message); return; }
 
     await fetchCodes();
-    if (onRefresh) onRefresh();   // refreshes the invite-code widget in admin sidebar
+    if (onRefresh) onRefresh();
   }
 
   return (
