@@ -20,7 +20,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
   const [showModal, setShowModal] = useState(false);
   const [loadingClinics, setLoadingClinics] = useState(true);
 
-  // 1. Load clinics
   useEffect(() => {
     supabase.from('clinics').select('id, name, address').order('name').then(({ data, error }) => {
       if (error) console.error(error);
@@ -29,7 +28,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
     });
   }, []);
 
-  // 2. Load doctors for selected clinic
   useEffect(() => {
     if (!selectedClinic) { setDoctors([]); return; }
     supabase
@@ -46,7 +44,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
       });
   }, [selectedClinic]);
 
-  // 3. Load available slots for selected doctor + date
   useEffect(() => {
     if (!selectedDoctor || !selectedDate) { setAvailableSlots([]); return; }
     const dayStart = `${selectedDate}T00:00:00`;
@@ -131,7 +128,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
         )}
       </AnimatePresence>
 
-      {/* Step 1: Clinic */}
       <div>
         <h2 className="text-xl font-semibold text-secondary mb-4 flex items-center gap-2">
           <Building2 className="w-5 h-5 text-primary" /> 1. Choose a clinic
@@ -163,7 +159,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
         </div>
       </div>
 
-      {/* Step 2: Doctor */}
       {selectedClinic && (
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="border-t border-gray-200 pt-6">
           <h2 className="text-xl font-semibold text-secondary mb-4 flex items-center gap-2">
@@ -198,7 +193,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
         </motion.div>
       )}
 
-      {/* Step 3: Date */}
       {selectedDoctor && (
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="border-t border-gray-200 pt-6">
           <h2 className="text-xl font-semibold text-secondary mb-4 flex items-center gap-2">
@@ -213,7 +207,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
         </motion.div>
       )}
 
-      {/* Step 4: Time slots */}
       {selectedDate && availableSlots.length > 0 && (
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="border-t border-gray-200 pt-6">
           <h2 className="text-xl font-semibold text-secondary mb-4 flex items-center gap-2">
@@ -236,7 +229,6 @@ export default function BookAppointment({ profile, onBookingComplete }) {
         </motion.div>
       )}
 
-      {/* Step 5: Confirm */}
       {selectedTime && (
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="border-t border-gray-200 pt-6">
           <h2 className="text-xl font-semibold text-secondary mb-4 flex items-center gap-2">
